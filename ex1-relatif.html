@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Exercice 1 - Relatif</title>
+    <style>
+      .container {
+        margin-bottom: 50px;
+      }
+      .box {
+        position: relative;
+        width: 100px;
+        height: 80px;
+        border: 2px solid #2e4a62;
+        margin-bottom: 10px;
+      }
+      .red {
+        background-color: #d8837b;
+      }
+      .beige {
+        background-color: #c0b898;
+      }
+      .blue {
+        background-color: #4a86e8;
+      }
+
+      .f2-2 {
+        left: 110px;
+      }
+      .f2-3 {
+        left: 220px;
+      }
+
+      .f3-1 {
+        width: 210px;
+      }
+      .f3-inline {
+        display: inline-block;
+        margin-right: 6px;
+      }
+      .f4-inline {
+        display: inline-block;
+        margin-right: 6px;
+      }
+    </style>
+  </head>
+  <body>
+    <h2>Méthode : Positionnement Relatif au flux normal</h2>
+
+    <h3>Figure 1</h3>
+    <div class="container">
+      <div class="box red"></div>
+      <div class="box beige"></div>
+      <div class="box blue"></div>
+    </div>
+
+    <h3>Figure 2</h3>
+    <div class="container">
+      <div class="box red"></div>
+      <div class="box beige f2-2"></div>
+      <div class="box blue f2-3"></div>
+    </div>
+
+    <h3>Figure 3</h3>
+    <div class="container">
+      <div class="box red f3-1"></div>
+      <br />
+      <div class="box beige f3-inline"></div>
+      <div class="box blue f3-inline"></div>
+    </div>
+
+    <h3>Figure 4</h3>
+    <div class="container">
+      <div class="box red f4-inline"></div>
+      <div class="box blue f4-inline"></div>
+      <br />
+      <div class="box beige"></div>
+    </div>
+  </body>
+</html>
