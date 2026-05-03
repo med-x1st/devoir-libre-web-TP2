@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Exercice 1 - Absolu</title>
+    <style>
+      body {
+        font-family: sans-serif;
+      }
+      .container {
+        position: relative;
+        width: 350px;
+        height: 300px;
+        margin-bottom: 40px;
+        border: 1px dashed #ccc;
+      }
+      .box {
+        position: absolute;
+        width: 100px;
+        height: 80px;
+        border: 2px solid #2e4a62;
+      }
+      .red {
+        background-color: #d8837b;
+      }
+      .beige {
+        background-color: #c0b898;
+      }
+      .blue {
+        background-color: #4a86e8;
+      }
+
+      .f1-1 {
+        top: 0;
+        left: 0;
+      }
+      .f1-2 {
+        top: 90px;
+        left: 0;
+      }
+      .f1-3 {
+        top: 180px;
+        left: 0;
+      }
+
+      .f2-1 {
+        top: 0;
+        left: 0;
+      }
+      .f2-2 {
+        top: 90px;
+        left: 110px;
+      }
+      .f2-3 {
+        top: 180px;
+        left: 220px;
+      }
+
+      .f3-1 {
+        top: 0;
+        left: 0;
+        width: 210px;
+      }
+      .f3-2 {
+        top: 90px;
+        left: 0;
+      }
+      .f3-3 {
+        top: 90px;
+        left: 110px;
+      }
+
+      .f4-1 {
+        top: 0;
+        left: 0;
+      }
+      .f4-2 {
+        top: 0;
+        left: 110px;
+      }
+      .f4-3 {
+        top: 90px;
+        left: 0;
+      }
+    </style>
+  </head>
+  <body>
+    <h2>Méthode : Positionnement Absolu</h2>
+
+    <h3>Figure 1</h3>
+    <div class="container">
+      <div class="box red f1-1"></div>
+      <div class="box beige f1-2"></div>
+      <div class="box blue f1-3"></div>
+    </div>
+
+    <h3>Figure 2</h3>
+    <div class="container">
+      <div class="box red f2-1"></div>
+      <div class="box beige f2-2"></div>
+      <div class="box blue f2-3"></div>
+    </div>
+
+    <h3>Figure 3</h3>
+    <div class="container">
+      <div class="box red f3-1"></div>
+      <div class="box beige f3-2"></div>
+      <div class="box blue f3-3"></div>
+    </div>
+
+    <h3>Figure 4</h3>
+    <div class="container">
+      <div class="box red f4-1"></div>
+      <div class="box blue f4-2"></div>
+      <div class="box beige f4-3"></div>
+    </div>
+  </body>
+</html>
